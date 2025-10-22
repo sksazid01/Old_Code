@@ -1,0 +1,71 @@
+#include<iostream>
+using namespace std;
+
+struct  node
+{
+    int data;
+    node *next;
+    node()
+    {
+        data=0;
+        next=NULL;
+        cout<<"data initilazied by 0 and next=NULL.";
+    }
+    node(int k)
+    {
+        data=k;
+        next=NULL;
+        cout<<"data initilazied by "<<data<<" and next=NULL.";
+    }
+};
+struct Singly_Linked_List
+{
+    node *head,*tail;
+    Singly_Linked_List();
+    void insertIntoHead(int);
+    void insertIntotail(int);
+    int deleteFromHead();
+    void printList();
+};
+
+Singly_Linked_List :: Singly_Linked_List()
+{
+    head=NULL;
+    tail=NULL;
+}
+
+void Singly_Linked_List :: insertIntoHead(int k)
+{
+    node *cur=new node(k);
+    if(head==NULL)
+    {
+        tail=head=cur;
+        return;
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int main()
+{
+
+    node *a;
+    node(4);
+
+    return 0;
+}

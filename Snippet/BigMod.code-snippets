@@ -1,0 +1,15 @@
+{
+	"": {
+		"prefix": "bigMod",
+		"body": [
+		  "int power(int base, int pw)",
+		  "{",
+		  "    if(pw == 0) return 1;",
+		  "    int x=power(base,pw/2);",
+		  "    x = (x*x)%MOD;",
+		  "    if(pw&1) x = (x*base)%MOD;",
+		  "    return x;",
+		  "}"
+		],
+		"description": ""
+	  }

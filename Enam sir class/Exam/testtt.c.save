@@ -1,0 +1,22 @@
+#include<stdio.h>
+int main ()
+{
+    int i,j,ct=1,n,mx=0;
+    scanf("%d",&n);
+    int a[n];
+    for(i=0;i<n;i++)
+        scanf("%d",&a[i]);
+
+    for(i=0;i<n-1;i++){
+        if(a[i+1]>=a[i])
+          ct++;
+
+        else
+            ct=1;
+
+             mx=mx>ct?mx:ct;
+    }
+
+    printf("%d",mx);
+    return 0;
+}

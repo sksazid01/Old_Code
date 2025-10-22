@@ -1,0 +1,18 @@
+#include<stdio.h>
+int main()
+{
+    double s,sum=0;
+    int a[200],n;
+
+    scanf("%d",&n);
+    int k=n;
+    while(n--)
+    {
+        scanf("%d",&a[n]);
+        sum=sum+a[n];
+    }
+    s=sum/k;
+    printf("%.12lf",s);
+    return 0;
+
+}

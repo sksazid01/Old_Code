@@ -1,0 +1,14 @@
+#include<stdio.h>
+
+int main()
+{
+    double i,j;
+
+scanf("%lf",&i);
+printf("%lf",ceil(i/5))
+
+
+
+
+    return 0;
+}

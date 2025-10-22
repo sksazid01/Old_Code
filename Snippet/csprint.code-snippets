@@ -1,0 +1,9 @@
+{
+	"": {
+		"prefix": "csprint",
+		"body": [
+		  "        int static cs=1;",
+		  "        cout<<\"Case \"<<cs++<<\": \";"
+		],
+		"description": ""
+	  }

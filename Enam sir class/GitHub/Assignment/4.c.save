@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main()
+{
+    int i,j;
+    char s[300];
+    scanf("%[^\n]",s);
+    printf("Hi %s, NIce to meet ",s);
+
+
+
+
+
+    return 0;
+}

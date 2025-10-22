@@ -1,0 +1,15 @@
+#include<stdio.h>
+#include<math.h>
+
+int main()
+{
+    double i,j,k;
+    scanf("%lf",&i);
+    j=i*i*i;
+k=0.16666666666667*acos(0)*2*j;
+
+printf("%.3lf",j-k);
+
+
+    return 0;
+}

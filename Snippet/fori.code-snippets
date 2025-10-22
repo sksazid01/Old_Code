@@ -1,0 +1,9 @@
+{"": {
+	"prefix": "fori",
+	"body": [
+	  "for(i=0;i<n;i++){",
+	  " $1 ",
+	  "}"
+	],
+	"description": ""
+  }

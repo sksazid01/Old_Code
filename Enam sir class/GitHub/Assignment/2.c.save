@@ -1,0 +1,8 @@
+#include<stdio.h>
+int main()
+{
+   unsigned long long s;
+    scanf("%ullo",&s);
+    printf("%llu",s);
+    return 0;
+}

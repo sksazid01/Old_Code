@@ -1,0 +1,33 @@
+#include<stdio.h>
+int main()
+{
+    int n;
+    scanf("%d",&n);
+
+//    if(n%2==0&&n>6)
+//
+//        printf("YES");
+//
+//    else if  (n%3==0||n<=6)
+//
+//        printf("YES YES");
+//
+//    else
+//
+//        printf("N0");
+//
+    switch(n%2==0&&n>6)
+    {
+    case 1:
+        printf("Yes");
+        break;
+        switch (n%3==0||n<=6)
+        {
+            case 1:printf("YES YES");
+        }
+    case 0:
+        printf("N0");
+
+    }
+
+}

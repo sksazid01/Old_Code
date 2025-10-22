@@ -1,0 +1,22 @@
+{
+	"": {
+		"prefix": "sieve",
+		"body": [
+		  "#define sz 90000000",
+		  "bool vis[sz + 1];",
+		  "vector<int> prime;",
+		  "void sieve()",
+		  "{",
+		  "    int lim = sqrt(sz + 1);",
+		  "      for (int i = 3; i <= lim; i += 2)",
+		  "         if (!vis[i])",
+		  "            for (int j = i * i; j < sz; j += i + i)",
+		  "                vis[j] = true;",
+		  "    prime.push_back(2);",
+		  "      for (int i = 3; i < sz; i += 2)",
+		  "         if (!vis[i])",
+		  "            prime.push_back(i);",
+		  "}"
+		],
+		"description": ""
+	  }

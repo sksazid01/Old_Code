@@ -1,0 +1,9 @@
+{
+    "cph.general.onceMaintainerMessage": false,
+    "explorer.sortOrder": "modified",
+    "explorer.fileNesting.enabled": true,
+    "search.sortOrder": "default",
+    "files.associations": {
+        "iostream": "cpp"
+    }
+}

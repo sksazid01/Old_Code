@@ -1,0 +1,35 @@
+#include<stdio.h>
+#include<math.h>
+void seive(long long);
+ long long prime[100000],siv[100000],ct;
+int main()
+{
+    long long mx;
+    printf("Enter Your Prime Factorization Limit   ");
+    scanf("%lld",&mx);
+    seive(mx);
+
+ for(int i=0;i<ct;i++)
+ printf("%d= %lld%c\n",i,siv[i],",\n"[i==mx-1]);
+
+}
+
+
+void seive(long long SZ)
+{
+    int limit=sqrt(SZ+1);
+    for(int i=3;i<=limit;i+=2)
+    {
+        if(!prime[i])
+        {
+            for(int j=i*i;j<SZ;j+=i+i)
+            {
+                prime[j]=1;
+            }
+        }
+    }
+  siv[ct++]=2;
+   for(int i=3;i<SZ;i+=2)
+    if(prime[i]==0)
+    siv[ct++]=i;
+}
